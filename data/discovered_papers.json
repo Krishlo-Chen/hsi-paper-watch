@@ -1,5 +1,53 @@
 [
   {
+    "id": "arxiv:2612.03132v1",
+    "title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
+    "short_name": null,
+    "authors": [
+      "Kaiwen Wang",
+      "Kaili Zheng",
+      "Wei Hu",
+      "Yiming Shi",
+      "Chenyi Guo",
+      "Ji Wu"
+    ],
+    "submitted": "2026-12-02T04:32:21Z",
+    "last_revised": "2026-12-02T04:32:21Z",
+    "discovered_on": "2026-12-04",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.03132v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.03132v1",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+      "candidates": [
+        {
+          "full_name": "arxivsub/arXivSub_daily_arxiv",
+          "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+          "description": "Daily arXiv AI summarization powered by arXivSub",
+          "stars": 4,
+          "updated_at": "2026-11-11T14:16:31Z"
+        },
+        {
+          "full_name": "cakerdsp/geometry-vision-daily",
+          "url": "https://github.com/cakerdsp/geometry-vision-daily",
+          "description": "a repo for geometry-vision paper ",
+          "stars": 2,
+          "updated_at": "2026-11-11T21:11:32Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Recovering metric geometry from a single image remains challenging for monocular depth and point-map estimators. Human body size provides a physical reference for scene scale, yet this information remains underutilized, with human depths and scales often poorly estimated. We present H-MoGe, a model that leverages human-scale cues to refine metric monocular geometry. We obtain person-specific depth cues from off-the-shelf human mesh recovery models. A Human-Scene Interaction (HSI) module relates human-scale cues to the surrounding scene, followed by a Detail Refinement module that updates the initial depth. We combine human-scale supervision with a Human-Context Affine Coherence (HCAC) loss to maintain consistency between people and their surroundings during depth refinement. Experiments demonstrate improvements in both metric depth accuracy and human-scale plausibility. Across six evaluation sources, mean AbsRel decreases from 0.1863 to 0.1308 relative to MoGe-3, while the human-scale anomaly rate beyond $3σ$ on OASIS drops from 41.54% to 2.27%."
+  },
+  {
     "id": "arxiv:2612.02234v1",
     "title": "ENACT: Single-Image Human-Scene Interaction Motion from Language via Foundation-Model Orchestration",
     "short_name": null,
