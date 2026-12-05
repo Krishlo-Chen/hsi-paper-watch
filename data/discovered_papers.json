@@ -1,5 +1,69 @@
 [
   {
+    "id": "arxiv:2612.05040v1",
+    "title": "InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation",
+    "short_name": null,
+    "authors": [
+      "Yukang Gao",
+      "Xingyu Chen",
+      "Yi Gu",
+      "Hanyang Cao",
+      "Yangchen Zhou",
+      "Fanghai Zhang",
+      "Renjing Xu",
+      "Lei Han"
+    ],
+    "submitted": "2026-12-03T05:43:19Z",
+    "last_revised": "2026-12-03T05:43:19Z",
+    "discovered_on": "2026-12-05",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.05040v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.05040v1",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/memoryunreal/awesome-whole-body-control",
+      "candidates": [
+        {
+          "full_name": "memoryunreal/awesome-whole-body-control",
+          "url": "https://github.com/memoryunreal/awesome-whole-body-control",
+          "description": null,
+          "stars": 9,
+          "updated_at": "2026-11-06T12:13:30Z"
+        },
+        {
+          "full_name": "arxivsub/arXivSub_daily_arxiv",
+          "url": "https://github.com/arxivsub/arXivSub_daily_arxiv",
+          "description": "Daily arXiv AI summarization powered by arXivSub",
+          "stars": 4,
+          "updated_at": "2026-11-11T14:16:31Z"
+        },
+        {
+          "full_name": "gaoyukang33/InterWeave",
+          "url": "https://github.com/gaoyukang33/InterWeave",
+          "description": null,
+          "stars": 3,
+          "updated_at": "2026-12-05T06:22:08Z"
+        },
+        {
+          "full_name": "gaoyukang33/InterWeave.web",
+          "url": "https://github.com/gaoyukang33/InterWeave.web",
+          "description": null,
+          "stars": 0,
+          "updated_at": "2026-12-03T04:19:02Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Generating human-object-scene interactions (HOSI) requires coordinating scene-scale navigation and object transport with fine-grained hand-object contact. Existing human-object interaction (HOI) datasets capture detailed human-object motions without scene geometry, whereas human-scene interaction (HSI) datasets lack articulated object manipulation, leaving paired supervision for both capabilities scarce. We present \\textbf{InterWeave}, a data and generation framework for full-body HOSI synthesis with articulated hands in indoor scenes. InterWeave voxelizes HOI swept volumes on a metric grid shared with indoor scenes to enable geometry-aware scene grounding and continuous collision verification, yielding 24 hours of motion (13,910 sequences) across 54 scenes. Building on this data, InterWeave decomposes generation across scene and contact scales. A global-to-local diffusion model first generates scene-compatible human and object trajectories together with body articulation from dynamic voxel observations. Given this coarse rollout, an object-centric refiner preserves the established scene-level motion and jointly denoises only contact-related articulation and a dense hand--surface relation field, using persistent surface anchors to suppress contact drift over time. Experiments show that InterWeave consistently outperforms prior methods on HOSI generation and transfers well to unseen scenes."
+  },
+  {
     "id": "arxiv:2612.03132v1",
     "title": "H-MoGe: Leveraging Human-Scale Cues for Metric Monocular Geometry",
     "short_name": null,
