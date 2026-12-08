@@ -1,0 +1,63 @@
+{
+  "id": "arxiv:2503.09342v3",
+  "title": "GASPACHO: Gaussian Splatting for Controllable Humans and Objects",
+  "short_name": null,
+  "authors": [
+    "Aymen Mir",
+    "Arthur Moreau",
+    "Helisa Dhamo",
+    "Peter Wonka",
+    "Zhensong Zhang",
+    "Gerard Pons-Moll",
+    "Eduardo Pérez-Pellitero"
+  ],
+  "submitted": "2025-03-12T12:38:48Z",
+  "last_revised": "2026-12-05T16:24:00Z",
+  "discovered_on": "2026-12-08",
+  "source": "arXiv",
+  "paper_url": "http://arxiv.org/abs/2503.09342v3",
+  "pdf_url": "https://arxiv.org/pdf/2503.09342v3",
+  "code": {
+    "status": "candidates_found",
+    "url": "https://github.com/luohongk/Embodied-AI-Daily",
+    "candidates": [
+      {
+        "full_name": "luohongk/Embodied-AI-Daily",
+        "url": "https://github.com/luohongk/Embodied-AI-Daily",
+        "description": "📚这个仓库是在arxiv上收集的有关VLN，VLA，World Model，SLAM，Gaussian Splatting,非线性优化等相关论文。每天都会自动更新！issue区域是最新10篇论文",
+        "stars": 522,
+        "updated_at": "2026-12-07T11:24:46Z"
+      },
+      {
+        "full_name": "Lee-JaeWon/2025-Arxiv-Paper-List-Gaussian-Splatting",
+        "url": "https://github.com/Lee-JaeWon/2025-Arxiv-Paper-List-Gaussian-Splatting",
+        "description": "📚 2025 Gaussian Splatting ArXiv Paper List — Updated Daily",
+        "stars": 121,
+        "updated_at": "2026-09-24T03:31:23Z"
+      },
+      {
+        "full_name": "zwr-04/HPE-arxiv-daily",
+        "url": "https://github.com/zwr-04/HPE-arxiv-daily",
+        "description": null,
+        "stars": 11,
+        "updated_at": "2026-05-13T02:50:16Z"
+      },
+      {
+        "full_name": "miraymen/gaspacho",
+        "url": "https://github.com/miraymen/gaspacho",
+        "description": null,
+        "stars": 0,
+        "updated_at": "2026-12-03T18:43:59Z"
+      }
+    ]
+  },
+  "duplicate_filter": {
+    "awesome_human_motion": "not_found",
+    "explicit_exclusions": "not_excluded"
+  },
+  "tags": [
+    "HSI",
+    "human-scene interaction"
+  ],
+  "summary": "We present GASPACHO, a method for generating photorealistic, controllable renderings of human-object interactions reconstructed from multi-view RGB video. Unlike prior work that reconstructs only the human and treats objects as background, GASPACHO simultaneously recovers animatable templates for both the human and the interacting object as distinct sets of Gaussians, thereby allowing for controllable renderings of novel human-object interactions in different poses from novel-camera viewpoints. We introduce a novel formulation that learns object Gaussian properties as canonical 2D maps anchored to the object surface rather than directly in 3D, yielding sharper, fine-grained object details for dynamic object reconstruction. We introduce a composition and occlusion-guided loss that supervises the human and the object only where each is visible. We further propose a contact constraint in Gaussian space that regularizes human-object relations and encourages plausible contact during animation. Across three benchmarks, BEHAVE, NeuralDome, and DNA-Rendering, GASPACHO achieves high-quality reconstructions under heavy occlusion and supports controllable synthesis of novel human-object interactions. We also demonstrate that our method allows for composition of humans and objects in 3D scenes and for the first time showcase that neural rendering can be used for the controllable generation of photorealistic humans interacting with dynamic objects in diverse scenes. Our project page is available at https://miraymen.github.io/gaspacho/."
+}

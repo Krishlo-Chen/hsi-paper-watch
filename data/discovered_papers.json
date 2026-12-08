@@ -1,5 +1,106 @@
 [
   {
+    "id": "arxiv:2612.08816v1",
+    "title": "Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation",
+    "short_name": null,
+    "authors": [
+      "Yingzhao Jian",
+      "Yize Gu",
+      "Hehe Fan"
+    ],
+    "submitted": "2026-12-05T11:57:41Z",
+    "last_revised": "2026-12-05T11:57:41Z",
+    "discovered_on": "2026-12-08",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.08816v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.08816v1",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/Shadow-Dream/FMS",
+      "candidates": [
+        {
+          "full_name": "Shadow-Dream/FMS",
+          "url": "https://github.com/Shadow-Dream/FMS",
+          "description": "Official implementation of \"Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation\"",
+          "stars": 7,
+          "updated_at": "2026-12-08T10:53:11Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Motion streaming enables arbitrary-length synthesis by repeatedly extending motion history or refining future predictions. Despite this flexibility, existing methods often struggle to balance responsiveness and generation quality. Longer generation windows delay responses to changing conditions, whereas shorter windows can destabilize streaming, leading to jerky motion and stagnation. We identify overreliance on motion history as the root cause of this instability. Our key insight is that streaming needs less history but more future. To this end, we propose FMS (Future-driven Motion Streaming), which explicitly models history and future guidance strengths, and modulates them through diffusion noise levels. Based on this design, we develop a future-driven test-time optimization strategy to optimize unexecuted future predictions for precise control. We further represent motion in absolute coordinates to enhance spatial interaction modeling. Together, these designs support high-fidelity, controllable motion across diverse interaction tasks. FMS reduces FID by 36.0% and sparse-keyframe control error by 73.0%, while remaining real-time responsive to changing conditions. FMS also reduces position error by 80.5% in human-scene interaction and improves text alignment by 10.4% in human-human interaction, respectively."
+  },
+  {
+    "id": "arxiv:2503.09342v3",
+    "title": "GASPACHO: Gaussian Splatting for Controllable Humans and Objects",
+    "short_name": null,
+    "authors": [
+      "Aymen Mir",
+      "Arthur Moreau",
+      "Helisa Dhamo",
+      "Peter Wonka",
+      "Zhensong Zhang",
+      "Gerard Pons-Moll",
+      "Eduardo Pérez-Pellitero"
+    ],
+    "submitted": "2025-03-12T12:38:48Z",
+    "last_revised": "2026-12-05T16:24:00Z",
+    "discovered_on": "2026-12-08",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2503.09342v3",
+    "pdf_url": "https://arxiv.org/pdf/2503.09342v3",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/luohongk/Embodied-AI-Daily",
+      "candidates": [
+        {
+          "full_name": "luohongk/Embodied-AI-Daily",
+          "url": "https://github.com/luohongk/Embodied-AI-Daily",
+          "description": "📚这个仓库是在arxiv上收集的有关VLN，VLA，World Model，SLAM，Gaussian Splatting,非线性优化等相关论文。每天都会自动更新！issue区域是最新10篇论文",
+          "stars": 522,
+          "updated_at": "2026-12-07T11:24:46Z"
+        },
+        {
+          "full_name": "Lee-JaeWon/2025-Arxiv-Paper-List-Gaussian-Splatting",
+          "url": "https://github.com/Lee-JaeWon/2025-Arxiv-Paper-List-Gaussian-Splatting",
+          "description": "📚 2025 Gaussian Splatting ArXiv Paper List — Updated Daily",
+          "stars": 121,
+          "updated_at": "2026-09-24T03:31:23Z"
+        },
+        {
+          "full_name": "zwr-04/HPE-arxiv-daily",
+          "url": "https://github.com/zwr-04/HPE-arxiv-daily",
+          "description": null,
+          "stars": 11,
+          "updated_at": "2026-05-13T02:50:16Z"
+        },
+        {
+          "full_name": "miraymen/gaspacho",
+          "url": "https://github.com/miraymen/gaspacho",
+          "description": null,
+          "stars": 0,
+          "updated_at": "2026-12-03T18:43:59Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "We present GASPACHO, a method for generating photorealistic, controllable renderings of human-object interactions reconstructed from multi-view RGB video. Unlike prior work that reconstructs only the human and treats objects as background, GASPACHO simultaneously recovers animatable templates for both the human and the interacting object as distinct sets of Gaussians, thereby allowing for controllable renderings of novel human-object interactions in different poses from novel-camera viewpoints. We introduce a novel formulation that learns object Gaussian properties as canonical 2D maps anchored to the object surface rather than directly in 3D, yielding sharper, fine-grained object details for dynamic object reconstruction. We introduce a composition and occlusion-guided loss that supervises the human and the object only where each is visible. We further propose a contact constraint in Gaussian space that regularizes human-object relations and encourages plausible contact during animation. Across three benchmarks, BEHAVE, NeuralDome, and DNA-Rendering, GASPACHO achieves high-quality reconstructions under heavy occlusion and supports controllable synthesis of novel human-object interactions. We also demonstrate that our method allows for composition of humans and objects in 3D scenes and for the first time showcase that neural rendering can be used for the controllable generation of photorealistic humans interacting with dynamic objects in diverse scenes. Our project page is available at https://miraymen.github.io/gaspacho/."
+  },
+  {
     "id": "arxiv:2612.05040v1",
     "title": "InterWeave: Bring Human-Object Interactions into 3D Scenes via Hierarchical Motion and Contact Generation",
     "short_name": null,
