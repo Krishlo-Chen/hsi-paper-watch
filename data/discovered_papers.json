@@ -1,5 +1,97 @@
 [
   {
+    "id": "arxiv:2612.17158v1",
+    "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
+    "short_name": null,
+    "authors": [
+      "Pradyumna YM",
+      "Yuxuan Xue",
+      "Xianghui Xie",
+      "István Sárándi",
+      "Gerard Pons-Moll"
+    ],
+    "submitted": "2026-12-10T17:29:13Z",
+    "last_revised": "2026-12-10T17:29:13Z",
+    "discovered_on": "2026-12-12",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.17158v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17158v1",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/cakerdsp/geometry-vision-daily",
+      "candidates": [
+        {
+          "full_name": "cakerdsp/geometry-vision-daily",
+          "url": "https://github.com/cakerdsp/geometry-vision-daily",
+          "description": "a repo for geometry-vision paper ",
+          "stars": 2,
+          "updated_at": "2026-11-11T21:11:32Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Humans constantly interact with the scene, and their bodies occlude the surfaces they touch. Reconstructing human-scene interaction from monocular video therefore requires scene geometry that is often invisible in the current frame, such as the chair under a seated human. Current video methods carry temporal context in latent states but do not reason explicitly about the geometry between body and scene, so their bodies float above or penetrate the surfaces. Frame-based methods resolve each body against explicit scene geometry, but ignore what earlier frames have shown about both the scene and the human, so they must guess occluded surfaces and produce temporally inconsistent motion. We present Dwell3R, a streaming method that reconstructs humans, scene, camera and contact from a monocular RGB stream with two complementary memories. A scene memory accumulates scene observations over the stream and returns, for any 3D query, the closest scene surface point and its normal, including on surfaces the human currently occludes. A human memory for each tracked human carries pose and contact evidence across frames. At every frame, Dwell3R queries the scene memory at body points to extract exactly what matters for interaction, namely contact and distance to the surface, and combines this with the human memory to correct the pose. We also introduce HSI-Hard, a benchmark of videos with exact geometry and contact annotations, controlled occlusion, truncation, and camera motion. Dwell3R achieves contact F1 scores of 0.417 on HSI-Hard and 0.605 on RICH, 1.8x and 1.9x those of the strongest video baseline, respectively, with better pose and smoother motion. A single RGB stream through Dwell3R gives better pseudo-labels for the EmbodMocap videos than the dataset's own two-camera RGB-D optimisation."
+  },
+  {
+    "id": "arxiv:2612.17010v1",
+    "title": "CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance",
+    "short_name": null,
+    "authors": [
+      "Xinyi Zhang",
+      "Lei Li",
+      "Angela Dai"
+    ],
+    "submitted": "2026-12-10T16:10:41Z",
+    "last_revised": "2026-12-10T16:10:41Z",
+    "discovered_on": "2026-12-12",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.17010v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.17010v1",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/NY1024/AgentSafety-Papers",
+      "candidates": [
+        {
+          "full_name": "NY1024/AgentSafety-Papers",
+          "url": "https://github.com/NY1024/AgentSafety-Papers",
+          "description": "Daily Tracking of LLM Agent Security Papers on arXiv",
+          "stars": 22,
+          "updated_at": "2026-12-07T12:22:35Z"
+        },
+        {
+          "full_name": "xzhang-t/CoAct",
+          "url": "https://github.com/xzhang-t/CoAct",
+          "description": null,
+          "stars": 1,
+          "updated_at": "2026-12-11T14:51:59Z"
+        },
+        {
+          "full_name": "greasebig/daily-video-papers",
+          "url": "https://github.com/greasebig/daily-video-papers",
+          "description": "Daily automated updates for video-related research papers from arXiv.",
+          "stars": 1,
+          "updated_at": "2026-11-30T05:50:46Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Human-scene interaction synthesis involves both higher-level semantic action planning while also coordinating finer-grained body motion within the 3D scene. We present CoAct, an agent-guided approach that couples high-level interaction planning with geometric motion refinement through explicit, revisable 3D contact plans. An agent uses action semantics and scene context to propose initial 3D contact plans, which translate interaction strategy into spatio-temporal constraints between relevant body parts and target scene locations. To realize these plans with more realistic motion, we use a video model prior to provide natural motion from which we can revise the contact plan. The revised contact plan then guides the optimization of the human motion, improving geometric consistency with the 3D scene while preserving the generated movements. Experiments across diverse real-world 3D scenes demonstrate that our approach significantly outperforms existing baselines in semantic alignment and motion naturalness, supporting complex, multi-stage interactions beyond predefined action categories. In our user study, CoAct receives over 94% of pairwise preferences across text following, physical plausibility, and overall motion quality."
+  },
+  {
     "id": "arxiv:2612.08816v1",
     "title": "Motion Streaming Needs Less History: A Future-Driven Model for Real-Time Responsive Human Motion and Interaction Generation",
     "short_name": null,
