@@ -1,5 +1,78 @@
 [
   {
+    "id": "arxiv:2612.23561v1",
+    "title": "Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation",
+    "short_name": null,
+    "authors": [
+      "Haohan Zhang",
+      "Xingyu Dai",
+      "Chenghao Xu",
+      "Yukuan Min",
+      "Xu Yang",
+      "Cheng Deng"
+    ],
+    "submitted": "2026-12-15T01:52:23Z",
+    "last_revised": "2026-12-15T01:52:23Z",
+    "discovered_on": "2026-12-16",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.23561v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23561v1",
+    "code": {
+      "status": "not_confirmed",
+      "url": null,
+      "candidates": []
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Human-scene interaction (HSI) synthesis aims to generate natural human motion that accomplishes intended actions while respecting scene geometry. However, motions that resemble reference trajectories may still miss target surfaces, intersect surrounding objects, or accumulate errors during long-term generation. We propose SceneIFO, a scene-aware continuous motion generation framework that learns from the interaction outcomes of its own trajectories. SceneIFO combines a masked autoregressive motion prior with conditional diffusion and residual scene control to relate general motion dynamics to local geometry and interaction goals. At its core, Interaction-feedback Optimization (IFO) evaluates complete rollouts using complementary feedback on task completion, target contact, penetration, and temporal consistency. Group-relative advantages guide continuous denoising updates, while reference-policy regularization and supervised replay constrain drift from the learned motion prior. Feedback optimization is confined to training, retaining the learned sampling procedure at inference. We evaluate navigation, sitting, lying, and long-term multi-action generation across synthetic and reconstructed scenes, examining interaction quality, motion semantics, diversity, and efficiency. More visualizations are available on our project page: https://anonymous.4open.science/r/SceneIFO-CVPR2027/"
+  },
+  {
+    "id": "arxiv:2612.23448v1",
+    "title": "CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors",
+    "short_name": null,
+    "authors": [
+      "Zhiyin Qian",
+      "Siwei Zhang",
+      "Bharat Lal Bhatnagar",
+      "Federica Bogo",
+      "Siyu Tang"
+    ],
+    "submitted": "2026-12-14T23:27:10Z",
+    "last_revised": "2026-12-14T23:27:10Z",
+    "discovered_on": "2026-12-16",
+    "source": "arXiv",
+    "paper_url": "http://arxiv.org/abs/2612.23448v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.23448v1",
+    "code": {
+      "status": "candidates_found",
+      "url": "https://github.com/Tianjoker/awesome-latent-action-world-models",
+      "candidates": [
+        {
+          "full_name": "Tianjoker/awesome-latent-action-world-models",
+          "url": "https://github.com/Tianjoker/awesome-latent-action-world-models",
+          "description": "Research papers on latent action world models, action representations, and policy pretraining.",
+          "stars": 0,
+          "updated_at": "2026-12-04T08:47:16Z"
+        }
+      ]
+    },
+    "duplicate_filter": {
+      "awesome_human_motion": "not_found",
+      "explicit_exclusions": "not_excluded"
+    },
+    "tags": [
+      "HSI",
+      "human-scene interaction"
+    ],
+    "summary": "Jointly reconstructing human motion, scene geometry, and camera trajectories from monocular video in a common metric world frame remains challenging. Despite recent progress, existing methods struggle to simultaneously achieve accurate, metric-scale human-scene reconstruction, plausible motion, and faithful image alignment. The scarcity of jointly annotated human-scene data further motivates effective exploitation of complementary geometric, human, and motion priors. We therefore present CHASER, a two-stage framework designed to preserve the strengths of these priors while leveraging their complementary information to overcome their individual limitations. First, we introduce a human-prompted scene reconstruction module that conditions a frozen scene reconstruction backbone on pretrained human features to improve human-scene relative placement; we further leverage estimated human bodies as metric references to recover scene scale through robust, training-free fitting, avoiding learned scale prediction from limited training data. Second, we incorporate a generative motion prior trained on large-scale motion capture data to recover plausible world-space motion. Finally, a learned fusion mechanism combines generated motion with image-aligned observations, while scene-aware guidance encourages physically plausible human-scene interactions. Our framework recovers humans, scene, and camera in a unified metric world frame, producing a consistent reconstruction that is accurate, temporally plausible, and aligned with the input video. Extensive experiments demonstrate substantial improvements in human motion reconstruction and metric scene accuracy over existing approaches."
+  },
+  {
     "id": "arxiv:2612.17158v1",
     "title": "Dwell3R: Streaming 4D Human-Scene Reconstruction with Persistent Spatiotemporal Memory",
     "short_name": null,

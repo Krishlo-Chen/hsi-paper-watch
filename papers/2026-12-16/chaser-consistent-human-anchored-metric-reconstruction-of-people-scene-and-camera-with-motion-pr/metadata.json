@@ -1,0 +1,40 @@
+{
+  "id": "arxiv:2612.23448v1",
+  "title": "CHASER: Consistent Human-Anchored Metric Reconstruction of People, Scene and Camera with Motion Priors",
+  "short_name": null,
+  "authors": [
+    "Zhiyin Qian",
+    "Siwei Zhang",
+    "Bharat Lal Bhatnagar",
+    "Federica Bogo",
+    "Siyu Tang"
+  ],
+  "submitted": "2026-12-14T23:27:10Z",
+  "last_revised": "2026-12-14T23:27:10Z",
+  "discovered_on": "2026-12-16",
+  "source": "arXiv",
+  "paper_url": "http://arxiv.org/abs/2612.23448v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.23448v1",
+  "code": {
+    "status": "candidates_found",
+    "url": "https://github.com/Tianjoker/awesome-latent-action-world-models",
+    "candidates": [
+      {
+        "full_name": "Tianjoker/awesome-latent-action-world-models",
+        "url": "https://github.com/Tianjoker/awesome-latent-action-world-models",
+        "description": "Research papers on latent action world models, action representations, and policy pretraining.",
+        "stars": 0,
+        "updated_at": "2026-12-04T08:47:16Z"
+      }
+    ]
+  },
+  "duplicate_filter": {
+    "awesome_human_motion": "not_found",
+    "explicit_exclusions": "not_excluded"
+  },
+  "tags": [
+    "HSI",
+    "human-scene interaction"
+  ],
+  "summary": "Jointly reconstructing human motion, scene geometry, and camera trajectories from monocular video in a common metric world frame remains challenging. Despite recent progress, existing methods struggle to simultaneously achieve accurate, metric-scale human-scene reconstruction, plausible motion, and faithful image alignment. The scarcity of jointly annotated human-scene data further motivates effective exploitation of complementary geometric, human, and motion priors. We therefore present CHASER, a two-stage framework designed to preserve the strengths of these priors while leveraging their complementary information to overcome their individual limitations. First, we introduce a human-prompted scene reconstruction module that conditions a frozen scene reconstruction backbone on pretrained human features to improve human-scene relative placement; we further leverage estimated human bodies as metric references to recover scene scale through robust, training-free fitting, avoiding learned scale prediction from limited training data. Second, we incorporate a generative motion prior trained on large-scale motion capture data to recover plausible world-space motion. Finally, a learned fusion mechanism combines generated motion with image-aligned observations, while scene-aware guidance encourages physically plausible human-scene interactions. Our framework recovers humans, scene, and camera in a unified metric world frame, producing a consistent reconstruction that is accurate, temporally plausible, and aligned with the input video. Extensive experiments demonstrate substantial improvements in human motion reconstruction and metric scene accuracy over existing approaches."
+}
