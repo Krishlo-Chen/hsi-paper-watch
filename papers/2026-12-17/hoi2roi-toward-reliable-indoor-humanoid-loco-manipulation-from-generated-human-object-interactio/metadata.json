@@ -1,0 +1,78 @@
+{
+  "id": "arxiv:2612.26246v1",
+  "title": "HOI2ROI: Toward Reliable Indoor Humanoid Loco-Manipulation from Generated Human-Object Interaction",
+  "short_name": null,
+  "authors": [
+    "Tuan Anh Tran",
+    "Phan Trong Dai",
+    "Quoc Bao Pham",
+    "Viet-Thanh Nguyen",
+    "Mai Thanh Nhat Truong",
+    "Hieu Cao",
+    "Omair Shahzad Bhatti",
+    "Alexander Fabisch",
+    "Erwin Wu",
+    "Melya Boukheddimi",
+    "An Thai Le",
+    "Vien Anh Ngo",
+    "Duy Minh Ho Nguyen",
+    "Jan Peters",
+    "Daniel Sonntag"
+  ],
+  "submitted": "2026-12-16T09:50:39Z",
+  "last_revised": "2026-12-16T09:50:39Z",
+  "discovered_on": "2026-12-17",
+  "source": "arXiv",
+  "paper_url": "http://arxiv.org/abs/2612.26246v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.26246v1",
+  "code": {
+    "status": "candidates_found",
+    "url": "https://github.com/YanjieZe/awesome-humanoid-robot-learning",
+    "candidates": [
+      {
+        "full_name": "YanjieZe/awesome-humanoid-robot-learning",
+        "url": "https://github.com/YanjieZe/awesome-humanoid-robot-learning",
+        "description": "A Paper List for Humanoid Robot Learning.",
+        "stars": 2940,
+        "updated_at": "2026-12-16T10:47:50Z"
+      },
+      {
+        "full_name": "BaiShuanghao/my_arXiv_daily",
+        "url": "https://github.com/BaiShuanghao/my_arXiv_daily",
+        "description": null,
+        "stars": 225,
+        "updated_at": "2026-12-04T12:41:25Z"
+      },
+      {
+        "full_name": "NY1024/AgentSafety-Papers",
+        "url": "https://github.com/NY1024/AgentSafety-Papers",
+        "description": "Daily Tracking of LLM Agent Security Papers on arXiv",
+        "stars": 23,
+        "updated_at": "2026-12-13T14:54:05Z"
+      },
+      {
+        "full_name": "cold-young/robotics_paper_daily",
+        "url": "https://github.com/cold-young/robotics_paper_daily",
+        "description": "Dexterous Manipulation (Customized version of \"jiangranlv/robotics_arXiv_daily\")",
+        "stars": 14,
+        "updated_at": "2026-12-07T13:16:14Z"
+      },
+      {
+        "full_name": "ttylerzh/robotics_paper_daily",
+        "url": "https://github.com/ttylerzh/robotics_paper_daily",
+        "description": "Customized version of \"cold-young/robotics_paper_daily\"",
+        "stars": 4,
+        "updated_at": "2026-11-12T07:15:49Z"
+      }
+    ]
+  },
+  "duplicate_filter": {
+    "awesome_human_motion": "not_found",
+    "explicit_exclusions": "not_excluded"
+  },
+  "tags": [
+    "HSI",
+    "human-scene interaction"
+  ],
+  "summary": "Teaching humanoids human-like whole-body interactions in everyday rooms is bottlenecked by data: robot teleoperation is costly to scale, and motion capture covers few objects and scenes. Two recent advances could lift this bottleneck. Generative human-object interaction (HOI) models synthesize diverse rearrangement motions in 3D scenes, and foundation trackers such as SONIC imitate unseen human motions on real humanoids. Together, they would turn any HOI generator into a zero-shot skill planner. Yet chaining them fails: generated motions contain penetrations and floating objects, and the tracker drifts in pace and position, so the robot closes its hands next to the box and bumps into furniture. Rather than retraining the generator for each robot, we keep it frozen and make the execution robust. Our method, HOI2ROI, builds on SONIC with two simple components. Online latent steering shifts SONIC's tokens along a calibrated basis to keep pace with the plan and avoid obstacles, without any training. Instead of engineering rewards, flaw-aware augmentation fine-tunes SONIC on references corrupted the way generators fail, so it recovers the intended interaction rather than copying the flaws; a gate uses this fine-tuned SONIC for interaction and the original one for walking. To evaluate this setting, we introduce HOI2ROI-Bench, 346 tasks from three HOI generators in rooms reconstructed from real scans. Trained only on OMOMO pick-and-place, HOI2ROI raises the pickup success rate from 0% to 88.7% in single rooms and 87.1% in multi-room houses, generalizes to unseen generators and rooms, and reaches 88.3% on a real Unitree G1. To our knowledge, this is the first work to pose, solve, and benchmark the direct execution of off-the-shelf generated HOI, on a real humanoid in real indoor scenes."
+}

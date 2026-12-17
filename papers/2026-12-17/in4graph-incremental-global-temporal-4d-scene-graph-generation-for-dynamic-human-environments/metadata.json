@@ -1,0 +1,44 @@
+{
+  "id": "arxiv:2612.04994v2",
+  "title": "In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments",
+  "short_name": null,
+  "authors": [
+    "Jaewon Bae",
+    "Ue-Hwan Kim"
+  ],
+  "submitted": "2026-12-03T04:58:05Z",
+  "last_revised": "2026-12-15T12:07:30Z",
+  "discovered_on": "2026-12-17",
+  "source": "arXiv",
+  "paper_url": "http://arxiv.org/abs/2612.04994v2",
+  "pdf_url": "https://arxiv.org/pdf/2612.04994v2",
+  "code": {
+    "status": "candidates_found",
+    "url": "https://github.com/Iron-LYK/Awesome-Embodied-Memory",
+    "candidates": [
+      {
+        "full_name": "Iron-LYK/Awesome-Embodied-Memory",
+        "url": "https://github.com/Iron-LYK/Awesome-Embodied-Memory",
+        "description": "A curated collection of Embodied memory research for WAM, VLA, and agentic robotics — with papers, code, and an interactive website.",
+        "stars": 56,
+        "updated_at": "2026-12-16T22:12:28Z"
+      },
+      {
+        "full_name": "AutoCompSysLab/In4Graph",
+        "url": "https://github.com/AutoCompSysLab/In4Graph",
+        "description": null,
+        "stars": 0,
+        "updated_at": "2026-12-14T04:59:25Z"
+      }
+    ]
+  },
+  "duplicate_filter": {
+    "awesome_human_motion": "not_found",
+    "explicit_exclusions": "not_excluded"
+  },
+  "tags": [
+    "HSI",
+    "human-scene interaction"
+  ],
+  "summary": "Scene graphs provide embodied agents with a structured representation for maintaining knowledge of their surroundings. In dynamic human environments, this requires both a persistent estimate of the current scene state and recognition of human-object interactions as they occur. Existing 3D scene graph methods typically emphasize persistent scene structure, while many 4D approaches focus on time-varying interactions; jointly modeling both remains underexplored. We formulate incremental global-temporal 4D scene graph generation, in which a system updates a persistent global scene graph while predicting frame-wise temporal human-object relations from streaming 3D observations. We introduce In4Graph, a dual-branch framework that models global and temporal relations in separate predicate spaces and exchanges information bidirectionally between the branches. Persistent scene context supports temporal reasoning, and temporally refined object features update global node representations. We also introduce Virtual4DSG, a benchmark with 3D observations, persistent object identities, human motion, and paired global and temporal relation annotations. On Virtual4DSG, In4Graph achieves global scan-level R@1000 of 92.3% and temporal scan-level R@3 of 61.2%, exceeding the strongest adapted baseline in the main comparison by 5.6 and 50.3 points, respectively. It also achieves the highest temporal recall at every level of target occlusion and higher global recall than both 3D baselines at intermediate scene states. Ablations show that the full In4Graph model achieves higher global and temporal recall than variants with a shared encoder or one-way exchange."
+}

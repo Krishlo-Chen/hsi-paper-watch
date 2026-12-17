@@ -1,0 +1,39 @@
+{
+  "id": "arxiv:2612.24275v1",
+  "title": "StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos",
+  "short_name": null,
+  "authors": [
+    "Zitong Huang",
+    "Ziwei Chen",
+    "Jinbao Wang",
+    "Feng Zheng"
+  ],
+  "submitted": "2026-12-15T11:33:12Z",
+  "last_revised": "2026-12-15T11:33:12Z",
+  "discovered_on": "2026-12-17",
+  "source": "arXiv",
+  "paper_url": "http://arxiv.org/abs/2612.24275v1",
+  "pdf_url": "https://arxiv.org/pdf/2612.24275v1",
+  "code": {
+    "status": "candidates_found",
+    "url": "https://github.com/Tianjoker/awesome-latent-action-world-models",
+    "candidates": [
+      {
+        "full_name": "Tianjoker/awesome-latent-action-world-models",
+        "url": "https://github.com/Tianjoker/awesome-latent-action-world-models",
+        "description": "Research papers on latent action world models, action representations, and policy pretraining.",
+        "stars": 0,
+        "updated_at": "2026-12-04T08:47:16Z"
+      }
+    ]
+  },
+  "duplicate_filter": {
+    "awesome_human_motion": "not_found",
+    "explicit_exclusions": "not_excluded"
+  },
+  "tags": [
+    "HSI",
+    "human-scene interaction"
+  ],
+  "summary": "Reconstructing evolving 3D scenes from egocentric videos remains challenging, as frequent human-object interactions under rapid camera motion not only introduce transient dynamics, but also continuously alter the surrounding environment. Foreground-background decomposition methods tackle unannotated monocular videos by decoupling transient motion into a deformable foreground and assigning persistent geometry to a 3D background, enabling both distractor-free scene reconstruction and coherent dynamic modeling. However, existing decomposition methods assume a single time-invariant background shared across the entire video, overlooking how the 3D scene evolves as objects are rearranged. Because a time-invariant background cannot reconcile conflicting states of an evolving scene across different timestamps, geometry from distinct moments simultaneously lingers in the background, compromising accurate scene reconstruction and foreground-background motion separation. To this end, we propose StepGauss, which reconstructs evolving 3D scenes within a unified foreground-background decomposition framework by modeling a temporally fine-grained 3D background. Building on the observation that human interactions transition an evolving environment between discrete static states, StepGauss pairs a camera-frame deformable foreground with a temporally fine-grained background that captures each static state. Each background Gaussian retains time-independent geometry and color to maintain multi-view consistency, modulating only its opacity across globally shared adaptive step boundaries. Extensive experiments on egocentric videos from HOI4D and EPIC-KITCHENS demonstrate that StepGauss outperforms state-of-the-art methods in held-out scene reconstruction, temporally fine-grained background fidelity, and foreground-background decomposition."
+}
